@@ -13,9 +13,11 @@ KEEP = {"who", "when", "where", "how", "which", "what", "most", "first"}
 QUESTION_WORDS = {"who", "when", "where", "how", "which", "what"}
 STOP = set(stopwords.words("english")) - KEEP
 STEM = PorterStemmer()
-THRESHOLD = 0.25
+THRESHOLD = 0.3
+LIVE_WORDS = {"current", "currently", "latest", "now", "today", "present", "recent", "newest"}
 
 GREETINGS = {"hi", "hello", "hey", "hii", "namaste", "good morning", "good evening"}
+LIVE_REPLY = "I only know historical cricket facts, so I cannot answer about current or latest events. Please check the BCCI website or ESPNcricinfo for live updates."
 FALLBACK = "Sorry, I could not find an answer to that. Try asking about Indian cricket records, World Cups, the IPL, stadiums or famous players."
 
 
@@ -45,6 +47,8 @@ class FAQBot:
             return "Please type a question.", 0.0
         if message.lower().strip("!. ") in GREETINGS:
             return "Hello! Ask me anything about Indian cricket.", 1.0
+        if LIVE_WORDS & set(re.findall(r"[a-z]+", message.lower())):
+            return LIVE_REPLY, 0.0
         cleaned = preprocess(message)
         vec = self.vectorizer.transform([cleaned])
         scores = cosine_similarity(vec, self.matrix)[0]

@@ -178,7 +178,9 @@
  {
   "q": [
    "How did India win at the Gabba?",
-   "India Australia 2021 Gabba Test"
+   "India Australia 2021 Gabba Test",
+   "Tell me about the Gabba",
+   "Gabba Test win"
   ],
   "a": "In January 2021, India chased down 328 to win the Brisbane Test at the Gabba, ending Australia's 32-year unbeaten run there and winning the series 2-1."
  },
@@ -237,5 +239,13 @@
    "Sourav Ganguly shirt waving"
   ],
   "a": "Sourav Ganguly captained India to a famous chase of 326 in the 2002 NatWest Series final at Lord's, and celebrated by waving his shirt from the balcony."
+ },
+ {
+  "q": [
+   "Who is the captain of India?",
+   "Who is India's captain?",
+   "Who is the India cricket team captain?"
+  ],
+  "a": "The captain changes over time and differs by format (Test, ODI, T20I), so I cannot give a reliable current answer. Please check the BCCI website or ESPNcricinfo."
  }
 ]
