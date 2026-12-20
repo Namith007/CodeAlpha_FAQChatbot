@@ -24,4 +24,5 @@ Open http://127.0.0.1:5000 in your browser.
 - `faqs.json` FAQ data (add your own questions here)
 
 ## Screenshot
-_Add a screenshot of the chat here._
+<img width="1772" height="863" alt="image" src="https://github.com/user-attachments/assets/fddb09a4-8e78-4b83-884d-8f898552123f" />
+
