@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indian Cricket FAQ Chatbot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #eaf0f4; --panel: #fff; --ink: #13293d; --muted: #5b6b79; --line: #cdd8e0; --accent: #0b6e6e; --accent-dark: #084f4f; --bot: #f3f8f8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Manrope", system-ui, sans-serif; background: var(--bg); color: var(--ink); min-height: 100vh; display: flex; justify-content: center; padding: 32px 16px; }
+  main { width: 100%; max-width: 720px; display: flex; flex-direction: column; height: calc(100vh - 64px); }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .sub { margin: 0 0 16px; color: var(--muted); }
+  #chat { flex: 1; overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .msg { max-width: 82%; padding: 10px 14px; border-radius: 10px; line-height: 1.5; white-space: pre-wrap; }
+  .bot { align-self: flex-start; background: var(--bot); border: 1px solid var(--line); }
+  .user { align-self: flex-end; background: var(--accent); color: #fff; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .chip { font: inherit; font-size: 0.85rem; padding: 6px 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); color: var(--ink); cursor: pointer; }
+  .chip:hover { border-color: var(--accent); }
+  form { display: flex; gap: 8px; }
+  input { flex: 1; font: inherit; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); background: var(--panel); }
+  button.send { font: inherit; font-weight: 500; padding: 12px 22px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; cursor: pointer; }
+  button.send:hover { background: var(--accent-dark); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Indian Cricket FAQ Chatbot</h1>
+  <p class="sub">Ask about records, World Cups, the IPL, stadiums and famous players.</p>
+  <div id="chat" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form id="form">
+    <input id="input" autocomplete="off" placeholder="Type your question" aria-label="Your question" autofocus>
+    <button class="send" type="submit">Send</button>
+  </form>
+</main>
+<script>
+const chat = document.getElementById("chat");
+const input = document.getElementById("input");
+const SUGGESTIONS = ["Who won the 2011 World Cup?", "How many centuries did Sachin score?", "What is the IPL?", "Biggest cricket stadium in India?"];
+
+function add(text, who) {
+  const div = document.createElement("div");
+  div.className = "msg " + who;
+  div.textContent = text;
+  chat.appendChild(div);
+  chat.scrollTop = chat.scrollHeight;
+}
+
+async function send(text) {
+  text = text.trim();
+  if (!text) return;
+  add(text, "user");
+  input.value = "";
+  try {
+    const res = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: text }) });
+    const data = await res.json();
+    add(data.answer, "bot");
+  } catch {
+    add("Could not reach the server. Make sure the app is running.", "bot");
+  }
+}
+
+document.getElementById("form").addEventListener("submit", e => { e.preventDefault(); send(input.value); });
+SUGGESTIONS.forEach(s => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "chip";
+  b.textContent = s;
+  b.addEventListener("click", () => send(s));
+  document.getElementById("chips").appendChild(b);
+});
+add("Hello! Ask me anything about Indian cricket.", "bot");
+</script>
+</body>
+</html>

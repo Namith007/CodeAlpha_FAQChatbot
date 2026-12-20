@@ -1,0 +1,241 @@
+[
+ {
+  "q": [
+   "What does BCCI stand for?",
+   "Who runs cricket in India?"
+  ],
+  "a": "BCCI stands for the Board of Control for Cricket in India. It was founded in 1928 and runs cricket in India, including the national teams and the IPL."
+ },
+ {
+  "q": [
+   "When did India play its first Test match?",
+   "Who captained India in its first Test?",
+   "When was India's first Test?"
+  ],
+  "a": "India played its first Test in 1932 at Lord's against England. C. K. Nayudu was the captain."
+ },
+ {
+  "q": [
+   "When did India win its first Test match?",
+   "India first Test victory"
+  ],
+  "a": "India's first Test win came in 1952 against England in Madras (now Chennai)."
+ },
+ {
+  "q": [
+   "When did India win the cricket World Cup?",
+   "How many ODI World Cups has India won?"
+  ],
+  "a": "India has won the men's ODI World Cup twice: in 1983 under Kapil Dev and in 2011 under MS Dhoni."
+ },
+ {
+  "q": [
+   "Who won the 1983 World Cup?",
+   "Tell me about India's 1983 World Cup win"
+  ],
+  "a": "India won the 1983 World Cup by beating the West Indies in the final at Lord's. Kapil Dev was the captain."
+ },
+ {
+  "q": [
+   "Who won the 2011 World Cup?",
+   "Where was the 2011 World Cup final played?"
+  ],
+  "a": "India won the 2011 World Cup by beating Sri Lanka in the final at the Wankhede Stadium, Mumbai. MS Dhoni was the captain."
+ },
+ {
+  "q": [
+   "When did India win the T20 World Cup?",
+   "How many T20 World Cups has India won?"
+  ],
+  "a": "India has won the men's T20 World Cup twice: in 2007 under MS Dhoni (beating Pakistan) and in 2024 under Rohit Sharma (beating South Africa)."
+ },
+ {
+  "q": [
+   "Which Champions Trophy titles has India won?",
+   "When did India win the Champions Trophy?"
+  ],
+  "a": "India won the Champions Trophy in 2002 (shared with Sri Lanka), 2013 under MS Dhoni, and 2025 under Rohit Sharma."
+ },
+ {
+  "q": [
+   "Which captain won all ICC trophies?",
+   "Which Indian captain won every white-ball ICC trophy?",
+   "How many trophies did Dhoni win?",
+   "Dhoni ICC trophies"
+  ],
+  "a": "MS Dhoni is the only captain to win the T20 World Cup (2007), the ODI World Cup (2011) and the Champions Trophy (2013)."
+ },
+ {
+  "q": [
+   "Who is known as the God of Cricket?",
+   "What are the nicknames of Indian cricketers?",
+   "Who is Captain Cool?",
+   "Who is The Wall?",
+   "Who is the Hitman?",
+   "Who is Master Blaster?"
+  ],
+  "a": "Sachin Tendulkar is called the God of Cricket and Master Blaster. Rahul Dravid is The Wall, MS Dhoni is Captain Cool, and Rohit Sharma is the Hitman."
+ },
+ {
+  "q": [
+   "How many international centuries did Sachin Tendulkar score?",
+   "Sachin Tendulkar records",
+   "How many hundreds did Sachin score?"
+  ],
+  "a": "Sachin Tendulkar scored 100 international centuries: 51 in Tests and 49 in ODIs. He also scored 15,921 Test runs and 18,426 ODI runs."
+ },
+ {
+  "q": [
+   "When did Sachin Tendulkar retire?",
+   "Where was Sachin Tendulkar's last Test?"
+  ],
+  "a": "Sachin Tendulkar retired in November 2013 after his 200th Test, played at the Wankhede Stadium in Mumbai."
+ },
+ {
+  "q": [
+   "Who scored the first double century in ODI cricket?",
+   "First ODI double hundred"
+  ],
+  "a": "Sachin Tendulkar scored the first ODI double century, 200 not out against South Africa in Gwalior in 2010."
+ },
+ {
+  "q": [
+   "What is the highest individual score in ODIs by an Indian?",
+   "Rohit Sharma double centuries"
+  ],
+  "a": "Rohit Sharma holds the highest ODI score, 264 against Sri Lanka at Eden Gardens in 2014. He has three ODI double centuries."
+ },
+ {
+  "q": [
+   "How many ODI centuries does Virat Kohli have?",
+   "Virat Kohli records",
+   "How many hundreds has Kohli scored in ODIs?",
+   "Kohli ODI hundreds",
+   "Kohli century record"
+  ],
+  "a": "Virat Kohli has the most ODI centuries in history, 51 at the time of writing, which passed Sachin Tendulkar's 49."
+ },
+ {
+  "q": [
+   "Who has scored the most Test runs for India?",
+   "Highest run scorer for India in Tests"
+  ],
+  "a": "Sachin Tendulkar has scored the most Test runs for India, 15,921. Rahul Dravid is next with 13,288."
+ },
+ {
+  "q": [
+   "Who was the first batsman to score 10000 Test runs?",
+   "Sunil Gavaskar records"
+  ],
+  "a": "Sunil Gavaskar was the first batsman in the world to score 10,000 Test runs, reaching the mark in 1987."
+ },
+ {
+  "q": [
+   "Who has taken the most Test wickets for India?",
+   "Anil Kumble records",
+   "Who took 10 wickets in an innings?",
+   "Who took all ten wickets against Pakistan?"
+  ],
+  "a": "Anil Kumble has taken the most Test wickets for India, 619. In 1999 he took all ten wickets in an innings (10 for 74) against Pakistan in Delhi."
+ },
+ {
+  "q": [
+   "What was Kapil Dev's famous innings?",
+   "Kapil Dev 175"
+  ],
+  "a": "In the 1983 World Cup, Kapil Dev scored an unbeaten 175 against Zimbabwe at Tunbridge Wells, rescuing India from 17 for 5."
+ },
+ {
+  "q": [
+   "Who hit six sixes in an over for India?",
+   "Yuvraj Singh six sixes"
+  ],
+  "a": "Yuvraj Singh hit six sixes in one over off Stuart Broad against England in the 2007 T20 World Cup in Durban."
+ },
+ {
+  "q": [
+   "What is the IPL?",
+   "When did the IPL start?"
+  ],
+  "a": "The Indian Premier League (IPL) is a T20 franchise league run by the BCCI. It started in 2008, and Rajasthan Royals won the first season."
+ },
+ {
+  "q": [
+   "Which team has won the most IPL titles?",
+   "How many times has Mumbai Indians won the IPL?",
+   "Which IPL team is the most successful?",
+   "Who has won the most IPL trophies?"
+  ],
+  "a": "Mumbai Indians and Chennai Super Kings are the most successful IPL teams with five titles each as of the 2025 season. Check the official IPL site for the latest count."
+ },
+ {
+  "q": [
+   "What is the Border-Gavaskar Trophy?",
+   "India vs Australia Test series trophy"
+  ],
+  "a": "The Border-Gavaskar Trophy is awarded for the Test series between India and Australia. It is named after Allan Border and Sunil Gavaskar and has been played since 1996-97."
+ },
+ {
+  "q": [
+   "How did India win at the Gabba?",
+   "India Australia 2021 Gabba Test"
+  ],
+  "a": "In January 2021, India chased down 328 to win the Brisbane Test at the Gabba, ending Australia's 32-year unbeaten run there and winning the series 2-1."
+ },
+ {
+  "q": [
+   "What is the Ranji Trophy?",
+   "India domestic cricket tournaments"
+  ],
+  "a": "The Ranji Trophy is India's premier first-class domestic tournament, started in 1934-35 and named after Ranjitsinhji. Mumbai has won it the most times."
+ },
+ {
+  "q": [
+   "Which is the biggest cricket stadium in India?",
+   "Largest cricket stadium in the world"
+  ],
+  "a": "The Narendra Modi Stadium in Ahmedabad is the largest cricket stadium in the world, with a capacity of about 132,000."
+ },
+ {
+  "q": [
+   "What are the famous cricket stadiums in India?",
+   "Where are the Indian cricket grounds?"
+  ],
+  "a": "Famous Indian grounds include Eden Gardens (Kolkata), Wankhede Stadium (Mumbai), M. A. Chidambaram Stadium (Chennai), Arun Jaitley Stadium (Delhi), M. Chinnaswamy Stadium (Bengaluru) and the Narendra Modi Stadium (Ahmedabad)."
+ },
+ {
+  "q": [
+   "Which women's cricketer scored 7000 ODI runs first?",
+   "Mithali Raj records"
+  ],
+  "a": "Mithali Raj, the former India captain, became the first woman to score more than 7,000 runs in ODIs, in 2019."
+ },
+ {
+  "q": [
+   "What is the Women's Premier League?",
+   "When did the WPL start?"
+  ],
+  "a": "The Women's Premier League (WPL) is the BCCI's women's T20 franchise league. It started in 2023, and Mumbai Indians won the first season."
+ },
+ {
+  "q": [
+   "Why is the Indian team called Men in Blue?",
+   "What colour is the Indian cricket jersey?"
+  ],
+  "a": "The Indian team is called the Men in Blue because of the blue jersey it wears in limited-overs cricket. Tests are played in white."
+ },
+ {
+  "q": [
+   "What are the formats of cricket?",
+   "How many overs in T20 and ODI?"
+  ],
+  "a": "Cricket has three main international formats: Test matches (up to five days, two innings each), ODIs (50 overs per side) and T20Is (20 overs per side)."
+ },
+ {
+  "q": [
+   "Who was India's captain when it won at Lord's in the NatWest Series?",
+   "Sourav Ganguly shirt waving"
+  ],
+  "a": "Sourav Ganguly captained India to a famous chase of 326 in the 2002 NatWest Series final at Lord's, and celebrated by waving his shirt from the balcony."
+ }
+]
